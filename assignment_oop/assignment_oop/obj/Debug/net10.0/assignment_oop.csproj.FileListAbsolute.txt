@@ -1,0 +1,15 @@
+D:\route\assignments\assignment oop\assignment_oop\assignment_oop\bin\Debug\net10.0\assignment_oop.exe
+D:\route\assignments\assignment oop\assignment_oop\assignment_oop\bin\Debug\net10.0\assignment_oop.deps.json
+D:\route\assignments\assignment oop\assignment_oop\assignment_oop\bin\Debug\net10.0\assignment_oop.runtimeconfig.json
+D:\route\assignments\assignment oop\assignment_oop\assignment_oop\bin\Debug\net10.0\assignment_oop.dll
+D:\route\assignments\assignment oop\assignment_oop\assignment_oop\bin\Debug\net10.0\assignment_oop.pdb
+D:\route\assignments\assignment oop\assignment_oop\assignment_oop\obj\Debug\net10.0\assignment_oop.GeneratedMSBuildEditorConfig.editorconfig
+D:\route\assignments\assignment oop\assignment_oop\assignment_oop\obj\Debug\net10.0\assignment_oop.AssemblyInfoInputs.cache
+D:\route\assignments\assignment oop\assignment_oop\assignment_oop\obj\Debug\net10.0\assignment_oop.AssemblyInfo.cs
+D:\route\assignments\assignment oop\assignment_oop\assignment_oop\obj\Debug\net10.0\assignment_oop.csproj.CoreCompileInputs.cache
+D:\route\assignments\assignment oop\assignment_oop\assignment_oop\obj\Debug\net10.0\assignment_oop.dll
+D:\route\assignments\assignment oop\assignment_oop\assignment_oop\obj\Debug\net10.0\refint\assignment_oop.dll
+D:\route\assignments\assignment oop\assignment_oop\assignment_oop\obj\Debug\net10.0\assignment_oop.pdb
+D:\route\assignments\assignment oop\assignment_oop\assignment_oop\obj\Debug\net10.0\assignment_oop.genruntimeconfig.cache
+D:\route\assignments\assignment oop\assignment_oop\assignment_oop\obj\Debug\net10.0\ref\assignment_oop.dll
+D:\route\assignments\assignment oop\assignment_oop\assignment_oop\obj\Debug\net10.0\assignme.FA4E27C8.Up2Date
